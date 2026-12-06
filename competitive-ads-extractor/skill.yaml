@@ -1,0 +1,5 @@
+name: "competitive-ads-extractor"
+title: "Competitive Ads Extractor"
+description: "Extracts and analyzes competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, problems, and creative approaches are working. Helps inspire and improve your own ad campaigns. From ComposioHQ/awesome-claude-skills."
+category: "Work and knowledge"
+include_in_prompt: false
